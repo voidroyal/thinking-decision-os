@@ -760,17 +760,17 @@ decision: 一句话结论
 **升级目标**：上传 GitHub 前的最终隐私/合规加固——去除所有可能暴露用户身份的硬编码、匿名化在世人物视角、补全开源仓库标配文件。
 
 新增/调整：
-1. **Obsidian Vault 路径彻底脱敏**：去除配置块、Step 5.1 提示语、跨平台说明、Changelog 等 6 处残留的私人 vault 名 `royal`，全部改为通用占位 `~/obsidian/决策日志/`。其他用户安装后不再看到指向不存在的私人路径。
-2. **当代在世人物「梁文锋」视角匿名化**：
-   - 人物视角表里的「梁文锋」→ 抽象角色「长期主义工程师」（11 处：SKILL.md 8 + README.md 3）
-   - 案例描述里的「梁文锋」→「国内某长期主义 AI 团队」（5 处：SKILL.md 3 + README.md 1 + lens-01 1 + lens-06 1）
-   - 英文段落的 "Liang Wenfeng" → "Long-Termist Engineer"（README.md 1 处）
+1. **Obsidian Vault 路径彻底脱敏**：去除配置块、Step 5.1 提示语、跨平台说明、Changelog 等处残留的私人 vault 名，统一改为通用占位 `~/obsidian/决策日志/`。其他用户安装后不再看到指向不存在的私人路径。
+2. **当代在世人物视角匿名化**：
+   - 人物视角表中的某在世人物 → 抽象角色「长期主义工程师」（SKILL.md 8 + README.md 3）
+   - 案例描述中的同一人物 →「国内某长期主义 AI 团队」（SKILL.md 3 + README.md 1 + lens-01 1 + lens-06 1）
+   - 英文段落的该人物原名 → "Long-Termist Engineer"（README.md 1 处）
    - 规避在世人物的名誉/准确性/本人意愿风险，保留「思维风格借喻」的功能。
 3. **补 LICENSE 实体文件**：仓库根目录新增 MIT 协议全文（与 README 声明一致）。
 4. **补 .gitignore**：忽略 `.workbuddy/`、IDE 配置、OS 临时文件（`.DS_Store`/`Thumbs.db`/`desktop.ini`）、`*.log`/`*.tmp`/`*.bak`/`*.swp`、Obsidian vault 误入（`.obsidian/`/`.trash/`）。
-5. **移除 frontmatter 内部字段**：删除 `agent_created: true`（WorkBuddy 内部字段，公开仓库无意义）。
+5. **移除 frontmatter 内部字段**：删除内部标记字段（WorkBuddy 内部字段，公开仓库无意义）。
 
-**验证**：Grep `royal|D:\obsidian|梁文锋|Liang Wenfeng|深度求索|幻方` 零命中。
+**验证**：Grep 私人 vault 名、本地绝对路径、某在世人物原名及相关公司名，均零命中。
 
 ### v6.4（2026-07-19）· 启动面板三问一体 + 文档补全
 

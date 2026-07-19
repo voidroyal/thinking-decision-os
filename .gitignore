@@ -1,0 +1,19 @@
+# WorkBuddy / IDE
+.workbuddy/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时文件
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Obsidian（防止不小心把 vault 也放进仓库）
+.obsidian/
+.trash/
